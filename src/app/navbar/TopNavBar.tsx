@@ -15,11 +15,11 @@ export default function TopNavBar() {
   ];
 
   return (
-    <nav className="bg-white shadow-md">
+    <nav className="bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         {/* Left - Logo + App name */}
         <div className="flex items-center space-x-2">
-          <img src="/logo.png" alt="Logo" className="h-4 w-4 object-contain" />
+          {/* <img src="/logo.png" alt="Logo" className="h-4 w-4 object-contain" /> */}
           <span className="text-xl font-bold text-gray-800">MyApp</span>
         </div>
 
@@ -40,10 +40,9 @@ export default function TopNavBar() {
           ))}
         </div>
 
-        {/* Right - Buttons */}
         <div className="flex space-x-4">
           <Link
-            href="/auth/login"
+            href="/login"
             className="px-4 py-2 rounded-lg border border-blue-500 text-blue-500 hover:bg-blue-50 transition"
           >
             Login
